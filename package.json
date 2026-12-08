@@ -41,7 +41,7 @@
     "typescript": "^5.7.0"
   },
   "dependencies": {
-    "@eslint/compat": "^2.0.5",
+    "@eslint/compat": "^2.1.1",
     "eslint": "^10.3.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-chai-friendly": "^1.2.0",
